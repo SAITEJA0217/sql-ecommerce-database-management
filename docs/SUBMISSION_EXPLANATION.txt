@@ -1,0 +1,7 @@
+This project implements a relational e-commerce database in MySQL 8.0+ using six related tables: customers, categories, products, orders, order_items, and payments. I used primary and foreign keys, unique and check constraints, appropriate data types, and indexes to maintain data integrity and support common lookup/reporting operations.
+
+The package includes schema creation and fictional sample data, CRUD and filtering examples, aggregate functions, GROUP BY/HAVING, INNER JOIN and LEFT JOIN reports, subqueries, EXPLAIN/index inspection, and separate COMMIT/ROLLBACK demonstrations. Business reports cover customer order history, product-wise and category-wise sales, successful payment revenue, top-selling products, customers without orders, and order payment details.
+
+Verification plan: run the three SQL scripts in order on MySQL 8.0+, check the documented sample row counts, confirm there are no orphan order-item references, inspect report results, and verify that COMMIT persists while ROLLBACK restores the prior stock value. The sample data is fictional. The project has not been represented as executed on the evaluator's system; execution screenshots should be captured from the actual MySQL run.
+
+Limitations: this is an educational model and does not implement production inventory reservation, taxes, shipping calculations, refunds, authentication, or payment reconciliation. Index performance should be evaluated with EXPLAIN and realistic data before making production claims.
